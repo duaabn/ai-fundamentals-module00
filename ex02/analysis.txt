@@ -1,0 +1,35 @@
+I read the lease (Vogsphere Lettings, a flat in Light City) against the Housing Code extract you uploaded. Four clauses are void, and the notice period is shorter than the lease says.
+
+Clauses deemed unwritten (Art. L-220)
+
+The Code is mandatory (L-210), so these clauses have no effect, but the rest of the lease still applies.
+
+Lease clause	Problem	Code reference
+4.1: rent by direct debit only	A landlord cannot require direct debit.	L-220 a)
+4.2: 10% penalty per week of late payment	Late-payment penalties are forbidden.	L-220 b)
+7.3: insurance only with Vogon Insurance	A landlord cannot impose an insurer.	L-220 d)
+7.5: no pets at all	A blanket ban is void, except for species classed as dangerous (e.g. the Ravenous Bugblatter Beast of Traal).	L-220 c)
+
+Notice period (Art. 6.1 vs L-212 and L-213)
+
+The lease says three months, which is the Code's default.
+Light City is on the high-demand list, so the notice period is one month (L-213, 1°). The Code overrides the lease here.
+Other grounds also give one month: employer relocation, job loss, a new job after job loss, a first job, a doctor-certified health reason, or a solidarity allowance.
+You must state the reason in the notice letter and send proof with it. For the high-demand ground, that means citing the property's location. Without a stated reason, the three months apply.
+Send the letter by recorded delivery with acknowledgement of receipt, by bailiff, or by hand against a signed receipt (L-214). The period starts the day the landlord receives it, not the day you send it.
+You only owe rent and charges during the notice period (L-215), and less if a new tenant moves in earlier with the landlord's agreement.
+
+Clauses that look fine
+
+Clause VII, no alterations without written consent, matches L-218. Painting and putting up shelves don't need consent.
+The joint inventory in VIII doesn't charge you for drawing it up, so it doesn't conflict with L-220 e).
+
+What I can't assess
+
+The extract says nothing about the deposit, the 6-month landlord notice, the quarterly VG-27b form, or the complaints procedure. I can't say whether those are valid.
+
+The file is also an unfilled template (names and dates are placeholders). It says "copy 1 of 3" but "signed in two copies". Check that against the version you actually signed.
+
+I'm not a lawyer, so for a dispute with the landlord a tenants' association or legal adviser is worth consulting.
+
+What are you trying to do with the lease: leave early, challenge a clause, or something else? I can draft the notice letter if that's it.
